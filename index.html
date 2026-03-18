@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Feedback Form</h2>
+        <form id="feedbackForm" novalidate>
+            <div class="form-group">
+                <label for="studentName">Student Name *</label>
+                <input type="text" id="studentName" name="studentName" required>
+                <div class="error" id="nameError">Name is mandatory.</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email ID *</label>
+                <input type="email" id="email" name="email" required>
+                <div class="error" id="emailError">Invalid email format.</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="mobile">Mobile Number *</label>
+                <input type="text" id="mobile" name="mobile" required placeholder="10-digit number">
+                <div class="error" id="mobileError">Mobile must be a valid 10-digit number.</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="department">Department *</label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option value="CS">Computer Science</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="ME">Mechanical Engineering</option>
+                    <option value="CE">Civil Engineering</option>
+                </select>
+                <div class="error" id="departmentError">Please select a department.</div>
+            </div>
+            
+            <div class="form-group">
+                <label>Gender *</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Male" required> Male</label>
+                    <label><input type="radio" name="gender" value="Female" required> Female</label>
+                    <label><input type="radio" name="gender" value="Other" required> Other</label>
+                </div>
+                <div class="error" id="genderError">Please select gender.</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="comments">Feedback Comments *</label>
+                <textarea id="comments" name="comments" rows="4" required></textarea>
+                <div class="error" id="commentsError">Feedback cannot be blank.</div>
+            </div>
+            
+            <div class="button-group">
+                <button type="submit" id="submitBtn" class="btn btn-primary">Submit</button>
+                <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
